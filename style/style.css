@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+     padding: 0;/*general style ignore */
+ 
+}
+#pro { background:linear-gradient(
+        0deg,
+        rgb(16,16,16) -19.5%,/*dewar mol karon holo opore dekho kalo color oita nich diye curl kore asche so oi color
+        dewr jnno linear gradient add korsi.er pore comma diye pic add kora jay nich diye curl korar jnno 0 deg disi*/
+        rgba(16,16,16,0)100%
+     )
+        ,url(/assets/hero-bg.png);
+    height: 970px;/*background pic er height screen onojay set kora hoi*/
+    background-repeat: no-repeat;/*background img repeat na korar jnno*/
+    background-size: cover;
+    background-position: center;/* img k center a ante*/
+    display: flex;/*ai class er child k niye kaj korte totha tader k center a ante*/
+    justify-content: center;
+    align-items: center;
+}
+#jafor{
+    width: 950px;
+    height: 135px;
+ 
+}
+#itish{
+    text-align: center;
+    background: rgba(255, 255, 255, 1);
+ 
+}
+#bri{
+    color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: Bold;
+font-size: 50px;
+font-weight: 700;
+line-height: 60px;
+letter-spacing: 0%;
+text-align: center;
+}
+
+.btn{
+padding: 15px 25px 15px 25px;
+background-color: rgb(32, 230, 32);
+color: rgba(255, 255, 255, 1);
+
+font-family: Work Sans;
+font-style: SemiBold;
+font-size: 20px;
+font-weight: 600;
+line-height: 23px;
+letter-spacing: 0%;
+text-align: center;
+border-radius: 8px;
+border: none;
+
+}
+.btnc{
+    text-align: center;
+    
+}
+
+#card-box{
+    width: 880px;
+    margin: 30px auto;
+}
+
+
